@@ -1,10 +1,10 @@
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix gml: <https://w3id.org/dmaic-gml#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix gml:  <https://github.com/dipotepede/dmaic-gml-ontology-artifacts#> .
 
-<https://w3id.org/dmaic-gml> rdf:type owl:Ontology ;
+<https://github.com/dipotepede/dmaic-gml-ontology-artifacts> rdf:type owl:Ontology ;
     rdfs:label "DMAIC-GML: An Ontology for Governed Machine Learning and Reliable AI"@en ;
     owl:versionInfo "1.2.0" ;
     rdfs:comment "A formal semantic metamodel grounding Statistical Process Control into runtime AI governance gates."@en .
@@ -16,7 +16,7 @@ gml:Application rdf:type owl:Class ;
 gml:ProcessPhase rdf:type owl:Class ;
     rdfs:comment "One of the five DMAIC quality assurance phases (Define, Measure, Analyze, Improve, Control)."@en .
 
-gml:DefinePhase rdf:type owl:Class ; rdfs:subClassOf gml:ProcessPhase .
+gml:DefinePhase  rdf:type owl:Class ; rdfs:subClassOf gml:ProcessPhase .
 gml:MeasurePhase rdf:type owl:Class ; rdfs:subClassOf gml:ProcessPhase .
 gml:AnalyzePhase rdf:type owl:Class ; rdfs:subClassOf gml:ProcessPhase .
 gml:ImprovePhase rdf:type owl:Class ; rdfs:subClassOf gml:ProcessPhase .
@@ -28,7 +28,7 @@ gml:OperationalParameter rdf:type owl:Class ;
 gml:StatisticalMetric rdf:type owl:Class ;
     rdfs:comment "A formal statistical function quantifying parameter dispersion or central tendency."@en .
 
-gml:StochasticStabilityScore rdf:type owl:Class ; 
+gml:StochasticStabilityScore rdf:type owl:Class ;
     rdfs:subClassOf gml:StatisticalMetric ;
     rdfs:comment "Shewhart-governed scale-invariant stability metric using ASTM d2=1.128 unbiasing constants."@en .
 
